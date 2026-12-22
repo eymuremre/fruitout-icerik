@@ -1,24 +1,18 @@
 {
  "bicim": 1,
- "icerik_surumu": 1,
+ "icerik_surumu": 2,
  "min_uygulama_build": 0,
  "kanal": "test",
  "ayarlar": {
   "reklam_kapali": false,
-  "tanitim_acik": true,
-  "tanitim_kart_acik": true,
+  "tanitim_acik": false,
+  "tanitim_kart_acik": false,
   "tanitim_tam_ekran_acik": false,
   "tanitim_baslangic_bolum": 1,
   "tanitim_gunluk_en_cok": 2,
   "tanitim_tam_ekran_aralik": 3
  },
- "tanitim": [
-  {
-   "dosya": "tanitim/pour_test_2026_12_8ee34ab525.json",
-   "sha256": "8ee34ab5256a2d32a3b820faeaa04b2f0c8c6bac97928631f5552044d733f274",
-   "boyut": 587
-  }
- ],
+ "tanitim": [],
  "oyunlarimiz": [
   {
    "kimlik": "kelime_bahcesi",
@@ -169,6 +163,30 @@
      "boyut": 1809570
     }
    }
+  }
+ ],
+ "etkinlikler": [
+  {
+   "kimlik": "gorev_karti",
+   "tur": "gorev_karti",
+   "acik": false,
+   "tekrar": {
+    "gun": 1,
+    "saat": 0,
+    "sure_sa": 168
+   },
+   "acilis_bolum": 1
+  },
+  {
+   "kimlik": "meyve_yarisi",
+   "tur": "meyve_yarisi",
+   "acik": false,
+   "tekrar": {
+    "gun": 5,
+    "saat": 12,
+    "sure_sa": 60
+   },
+   "acilis_bolum": 1
   }
  ]
 }

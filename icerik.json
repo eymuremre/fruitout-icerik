@@ -1,12 +1,12 @@
 {
  "bicim": 1,
- "icerik_surumu": 1,
+ "icerik_surumu": 2,
  "min_uygulama_build": 0,
  "kanal": "genel",
  "ayarlar": {
   "reklam_kapali": false,
-  "tanitim_acik": true,
-  "tanitim_kart_acik": true,
+  "tanitim_acik": false,
+  "tanitim_kart_acik": false,
   "tanitim_tam_ekran_acik": false,
   "tanitim_baslangic_bolum": 30,
   "tanitim_gunluk_en_cok": 2,
@@ -161,6 +161,68 @@
      "dosya": "oyunlarimiz/purrfect_pour.ogv",
      "sha256": "29130393372c22aeabd6c0363f694d472fb4a6b4fd626d2d0d2288233632451b",
      "boyut": 1809570
+    }
+   }
+  }
+ ],
+ "etkinlikler": [
+  {
+   "kimlik": "gorev_karti",
+   "tur": "gorev_karti",
+   "acik": false,
+   "tekrar": {
+    "gun": 1,
+    "saat": 0,
+    "sure_sa": 168
+   },
+   "acilis_bolum": 12,
+   "oduller": {
+    "sira": {
+     "altin": 50
+    },
+    "kart": {
+     "altin": 300,
+     "can_dk": 30,
+     "calkala": 1,
+     "cekic": 1,
+     "dondur": 1
+    }
+   }
+  },
+  {
+   "kimlik": "meyve_yarisi",
+   "tur": "meyve_yarisi",
+   "acik": false,
+   "tekrar": {
+    "gun": 5,
+    "saat": 12,
+    "sure_sa": 60
+   },
+   "acilis_bolum": 20,
+   "kurallar": {
+    "rakip": 19,
+    "medyan": 2500,
+    "sapma": 0.45,
+    "uyum": 0.5
+   },
+   "oduller": {
+    "1": {
+     "altin": 600,
+     "can_dk": 60,
+     "calkala": 1,
+     "cekic": 1,
+     "dondur": 1
+    },
+    "2": {
+     "altin": 300,
+     "cekic": 1
+    },
+    "3": {
+     "altin": 150,
+     "calkala": 1
+    },
+    "4-10": {
+     "altin": 50
     }
    }
   }
