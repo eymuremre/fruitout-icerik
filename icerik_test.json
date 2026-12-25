@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 2,
+ "icerik_surumu": 3,
  "min_uygulama_build": 0,
  "kanal": "test",
  "ayarlar": {
@@ -98,9 +98,16 @@
     }
    },
    "video": {
-    "dosya": "oyunlarimiz/purrfect_sort.ogv",
-    "sha256": "98839052d426fd8f9e5264da893d330aac62a4059c35f70daf1af07f062d19f0",
-    "boyut": 976585
+    "tr": {
+     "dosya": "oyunlarimiz/purrfect_sort_tr.ogv",
+     "sha256": "c226876c96068df8b9f64174576ad0251874e84bf260afe61272f53b7170fdec",
+     "boyut": 1240601
+    },
+    "en": {
+     "dosya": "oyunlarimiz/purrfect_sort_en.ogv",
+     "sha256": "c80030d4c53d512489472c419ba3cc9eedb7ca070e7cbe793c6bcac35d7e1ccd",
+     "boyut": 1233078
+    }
    }
   },
   {
